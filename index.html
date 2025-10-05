@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Freelance Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">
+          <span class="logo" aria-hidden="true">YN</span>
+          <span class="brand-name">Your Name</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Hi, I’m <strong>Your Name</strong></h1>
+            <p class="tagline">I build clean, responsive, and accessible websites using <strong>HTML</strong> &amp; <strong>CSS</strong>.</p>
+            <p class="cta-row">
+              <a class="btn primary" href="#projects">View My Work</a>
+              <a class="btn ghost" href="#contact">Contact Me</a>
+            </p>
+          </div>
+
+          <div class="hero-aside">
+            <div class="avatar" role="img" aria-label="Profile picture">YP</div>
+            <p class="muted">Freelance Front-end Developer • HTML &amp; CSS Specialist</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="about container">
+        <h2>About Me</h2>
+        <p>I’m a freelance front-end developer with a focus on building structured, responsive layouts using semantic HTML and modern CSS. I enjoy crafting accessible interfaces and clean, maintainable code.</p>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="skills">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <div class="skill"><div class="skill-head"><strong>HTML5</strong><span>95%</span></div><div class="progress"><span style="width:95%"></span></div></div>
+            <div class="skill"><div class="skill-head"><strong>CSS3</strong><span>92%</span></div><div class="progress"><span style="width:92%"></span></div></div>
+            <div class="skill"><div class="skill-head"><strong>Responsive Design</strong><span>90%</span></div><div class="progress"><span style="width:90%"></span></div></div>
+            <div class="skill"><div class="skill-head"><strong>Flexbox</strong><span>88%</span></div><div class="progress"><span style="width:88%"></span></div></div>
+            <div class="skill"><div class="skill-head"><strong>Grid</strong><span>85%</span></div><div class="progress"><span style="width:85%"></span></div></div>
+            <div class="skill"><div class="skill-head"><strong>Accessibility</strong><span>80%</span></div><div class="progress"><span style="width:80%"></span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="projects container">
+        <h2>Projects</h2>
+        <div class="project-list">
+          <article class="project-card">
+            <h3>Portfolio Website</h3>
+            <p class="project-desc">A minimal, fast portfolio showcasing projects with a focus on typography and layout.</p>
+            <div class="project-meta">Tech: HTML, CSS • <a href="#">Live demo</a> • <a href="#">GitHub</a></div>
+          </article>
+          <article class="project-card">
+            <h3>Landing Page</h3>
+            <p class="project-desc">Responsive landing page with feature sections, pricing cards, and mobile-first design.</p>
+            <div class="project-meta">Tech: HTML, CSS • <a href="#">Live demo</a> • <a href="#">GitHub</a></div>
+          </article>
+          <article class="project-card">
+            <h3>UI Kit</h3>
+            <p class="project-desc">Reusable CSS component library demonstrating buttons, forms, and accessibility patterns.</p>
+            <div class="project-meta">Tech: HTML, CSS • <a href="#">Live demo</a> • <a href="#">GitHub</a></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p><strong>Email</strong><br><a href="mailto:youremail@example.com">youremail@example.com</a></p>
+            <p><strong>LinkedIn</strong><br><a href="#">linkedin.com/in/yourprofile</a></p>
+            <p><strong>GitHub</strong><br><a href="#">github.com/yourusername</a></p>
+          </div>
+          <form class="contact-form" action="#" method="post" onsubmit="return false;">
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Your email" required>
+            <textarea name="message" placeholder="Message" required></textarea>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>&copy; Your Name — 2025</div>
+        <div class="socials">
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="mailto:youremail@example.com">Email</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
